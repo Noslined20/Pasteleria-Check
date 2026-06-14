@@ -1,0 +1,13 @@
+/* scanner/scanner.css */
+*{box-sizing:border-box} body{margin:0;font-family:system-ui,Segoe UI,Arial}
+.wrap{max-width:720px;margin:24px auto;padding:16px}
+h1{margin:0 0 8px}
+.clock{font-size:48px;font-weight:700;margin:8px 0 16px}
+.device{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+.device input{flex:1;min-width:280px;padding:8px 10px}
+.controls{display:flex;gap:8px;margin:12px 0}
+.controls button{padding:10px 14px;font-size:16px}
+.reader{width:100%;max-width:720px;margin:8px 0}
+.result{margin-top:12px;padding:10px;border-radius:8px;background:#f6f7f9}
+.result.ok{border-left:6px solid #26a269}
+.result.err{border-left:6px solid #c01c28}
